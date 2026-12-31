@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Telegram remote",
+    "description": "Control DeepSeek Harness sessions from Telegram: send prompts, follow live tool progress, answer approval and question buttons, and manage sessions, models, reasoning effort, and permission presets. Configure bot token and authorized chats on this plugin page or via TG_BOT_TOKEN and TG_ALLOWED_CHAT environment variables."
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Telegram 리모트",
+    "description": "Telegram에서 DeepSeek Harness 세션을 원격 제어합니다: 프롬프트 전송, 실시간 도구 진행 상황 확인, 승인/질문 버튼 응답, 세션·모델·추론 강도·권한 프리셋 관리를 지원합니다. 이 플러그인 설정 페이지 또는 TG_BOT_TOKEN, TG_ALLOWED_CHAT 환경 변수로 설정하세요."
+  }
+}

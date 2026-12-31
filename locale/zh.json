@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Telegram 遥控",
+    "description": "在 Telegram 中远程控制 DeepSeek Harness 会话：发送任务、实时查看回复与工具进度、点击按钮处理审批与提问，并管理会话、模型、推理强度与权限预设。可在此插件页面配置 Bot Token 与授权用户/群组，或通过 TG_BOT_TOKEN、TG_ALLOWED_CHAT 环境变量配置。"
+  }
+}
