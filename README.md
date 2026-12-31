@@ -22,26 +22,27 @@ Control your DSH agent from Telegram in both **DSH Desktop** (`desktop` profile)
 
 1. Open **Plugins** in DeepSeek Harness.
 2. Click **Add plugin** and enter either:
-   - the GitHub repository URL (`https://github.com/X0oo/dsh-plugin-tg-bridge.git`), or
-   - the absolute path to your local clone directory.
+   - the release tarball URL (recommended, avoids Windows `pnpm`/`git ls-remote` issues):
+     `https://github.com/X0oo/dsh-plugin-tg-bridge/releases/latest/download/dsh-plugin-tg-bridge.tgz`
+   - or the absolute path to your local clone directory.
 3. Enable **Telegram remote** and configure your Bot Token and allowed Chat IDs directly on the plugin's page.
 
 ### Option 2: CLI (`dsh plugin`)
 
-Install into the `web` or `desktop` profile:
+Install into the `web` or `desktop` profile using the release tarball:
 
 ```bash
-# For DSH Web
-dsh plugin --profile web add https://github.com/X0oo/dsh-plugin-tg-bridge.git
-
 # For DSH Desktop
-dsh plugin --profile desktop add https://github.com/X0oo/dsh-plugin-tg-bridge.git
+dsh plugin --profile desktop add https://github.com/X0oo/dsh-plugin-tg-bridge/releases/latest/download/dsh-plugin-tg-bridge.tgz
+
+# For DSH Web
+dsh plugin --profile web add https://github.com/X0oo/dsh-plugin-tg-bridge/releases/latest/download/dsh-plugin-tg-bridge.tgz
 ```
 
 Or install from a local directory:
 
 ```bash
-dsh plugin --profile web add /path/to/dsh-plugin-tg-bridge
+dsh plugin --profile desktop add /path/to/dsh-plugin-tg-bridge
 ```
 
 ## Configuration
